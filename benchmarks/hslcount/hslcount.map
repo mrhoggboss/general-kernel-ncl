@@ -1,0 +1,4 @@
+{
+  global: ma57bd_; hslcount_reset; hslcount_total; hslcount_code; hslcount_other;
+  local: *;
+};
